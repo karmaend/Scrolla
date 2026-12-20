@@ -1,0 +1,19 @@
+{
+  "name": "Scrolla \u2014 Read in flow",
+  "short_name": "Scrolla",
+  "description": "A smooth, swipe-first reader for EPUB, TXT and PDF books.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f5fa",
+  "theme_color": "#6750a4",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
